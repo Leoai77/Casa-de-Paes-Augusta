@@ -295,7 +295,7 @@ export default function App() {
               >
                 <div className="absolute inset-0 bg-stone-900/5 transform rotate-3 rounded-2xl translate-y-2 translate-x-2"></div>
                 <img 
-                  src="https://instagram.fcgh23-1.fna.fbcdn.net/v/t51.82787-15/640883106_18566731504022594_659417438441762614_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&ig_cache_key=MzQyMjk2MDI2Mzc4NTYzNTc1Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6InhwaWRzLjEwODB4MTA4MC5zZHIuQzMifQ%3D%3D&_nc_ohc=fjyezaCvswUQ7kNvwE8e3v5&_nc_oc=AdkNlndFpWyz2Qj2K7WXViq3Bi8cNQWRrt1BpOw0Haa-9EjpKX5qS_fgUu4_8Vqk4mPd6k91x39ypsxf1epC0r4M&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=instagram.fcgh23-1.fna&_nc_gid=dPa3_t0jMobbsoo97X6PDQ&_nc_ss=8&oh=00_AfxQtT7L15Qk85gCUhwftv6Cj87dbQDNeYh05MUx8vOUpQ&oe=69AB5439" 
+                  src="https://i.ibb.co/tp0ML8Wh/Save-Clip-App-640883106-18566731504022594-659417438441762614-n.jpg" 
                   alt="Estamos no iFood" 
                   className="relative rounded-2xl shadow-2xl max-w-xs md:max-w-sm w-full object-cover border-4 border-white"
                   referrerPolicy="no-referrer"
